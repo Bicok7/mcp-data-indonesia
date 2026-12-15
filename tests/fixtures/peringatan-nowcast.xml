@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <?xml-stylesheet type="text/xsl" href="/cap/nowcast-rss-style.xsl"?>
+    <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+        <channel>
+            <title>Peringatan Dini Cuaca BMKG</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/rss.xml</link>
+            <description>Peringatan Dini Cuaca dari BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)</description>
+            <atom:link href="https://www.bmkg.go.id/alerts/nowcast/id/rss.xml" rel="self" type="application/rss+xml"/>
+            <language>id</language>
+            <copyright>public domain</copyright>
+            <pubDate>Mon, 14 Dec 2026 14:46:37 +0000</pubDate>
+            <lastBuildDate>Mon, 14 Dec 2026 14:46:37 +0000</lastBuildDate>
+            <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+            
+        <item>
+            <title>Hujan Lebat disertai Petir di Jakarta</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJK20261214007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 14 December 2026, 21:49 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, BOGOR TIMUR, BOGOR UTARA, CIAMPEA, CIBUNGBULANG, CIJERUK, CIOMAS, DRAMAGA, KEPULAUAN SERIBU SELATAN., KEPULAUAN SERIBU UTARA, LEUWILIANG, MUARAGEMBONG, PAMIJAHAN, SUKARAJA, TAMANSARI, TANAH SAREAL, TENJOLAYA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 22:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.14.14.31.007</guid>
+            <pubDate>Mon, 14 Dec 2026 21:39:00 +0700</pubDate>
+        </item><item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKT20261214002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 14 December 2026, 22:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di TABANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 00:10 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.14.14.64.002</guid>
+            <pubDate>Mon, 14 Dec 2026 22:34:00 +0800</pubDate>
+        </item><item>
+            <title>Hujan Lebat disertai Petir di Jawa Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJH20261214006_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 14 December 2026, 22:00 WIB di sebagian wilayah Jawa Tengah, khususnya di BAGELEN, BANSARI, BANYUURIP, BAYAN, BENER, BRANGSONG, BRUNO, BULU, BUTUH, GEBANG, GEMAWANG, GRABAG, KAJORAN, KALIANGKRIK, KALIBAWANG, KALIGESING, KALIKAJAR, KALIWUNGU, KALIWUNGU SELATAN, KALORAN, KANDANGAN, KEDU, KEMIRI, KEPIL, KLEDUNG, KUTOARJO, LIMBANGAN, LOANO, MIJEN, NGADIREJO, NGAMPEL, NGOMBOL, PARAKAN, PITURUH, PURWODADI, PURWOREJO, SALAMAN, SAPURAN, SELOPAMPANG, SINGOROJO, TEMANGGUNG, TEMBARAK, TEMPURAN, TLOGOMULYO, WINDUSARI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 00:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.14.14.33.006</guid>
+            <pubDate>Mon, 14 Dec 2026 21:30:00 +0700</pubDate>
+        </item><item>
+            <title>Hujan Lebat disertai Petir di Sumatera Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSU20261214006_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 14 December 2026, 22:00 WIB di sebagian wilayah Sumatera Utara, khususnya di ANDAM DEWI, BADIRI, BAHOROK, BARUS UTARA, BATANG ANGKOLA, BATANG SERANGAN, BONATUA LUNASI, GAROGA, GIRSANG SIPANGAN BOLON, HARIAN, HIBALA, HURISTAK, HUTA RAJA TINGGI, LUMUT, MUARA BATANG GADIS, MUARA BATANG TORU, NAINGGOLAN, ONAN RUNGGU, PADANG BOLAK JULU, PAKKAT, PALIPI, PANGARIBUAN, PARLILITAN, PARMAKSIAN, PEMATANG SIDAMANIK, PINANGSORI, PINTU POHAN MERANTI, PORSEA, PULAU-PULAU BATU, PULAU-PULAU BATU TIMUR, PULAU-PULAU BATU UTARA, SALAPIAN, SIBORONG-BORONG, SIPAHUTAR, STM HULU, TANAH MASA, TARABINTANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 02:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.14.14.12.006</guid>
+            <pubDate>Mon, 14 Dec 2026 21:30:00 +0700</pubDate>
+        </item>
+</channel>
+</rss>

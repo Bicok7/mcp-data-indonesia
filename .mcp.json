@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "data-indonesia": {
+      "command": "node",
+      "args": ["dist/index.js"]
+    }
+  }
+}

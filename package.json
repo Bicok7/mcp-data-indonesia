@@ -1,0 +1,65 @@
+{
+  "name": "mcp-data-indonesia",
+  "version": "0.1.0",
+  "description": "MCP server untuk data publik Indonesia: gempa dan cuaca BMKG, harga pangan, kurs, hari libur, jadwal sholat, wilayah, dan dataset pemerintah dari data.go.id.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "indonesia",
+    "bmkg",
+    "gempa",
+    "kurs",
+    "hari-libur",
+    "cuaca",
+    "harga-pangan",
+    "open-data",
+    "satu-data-indonesia"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bicok7/mcp-data-indonesia.git"
+  },
+  "homepage": "https://github.com/Bicok7/mcp-data-indonesia#readme",
+  "bugs": {
+    "url": "https://github.com/Bicok7/mcp-data-indonesia/issues"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-data-indonesia": "dist/index.js",
+    "mcp-data-indonesia-sync": "dist/sync-cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:live": "npm run build && vitest run --config vitest.live.config.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "eval": "npm run build && tsx evals/pemilihan-tool.ts",
+    "sync": "npm run build && node dist/sync-cli.js",
+    "contoh": "npm run build && tsx examples/tanya-ollama.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "fflate": "^0.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}
